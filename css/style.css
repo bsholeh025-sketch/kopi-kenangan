@@ -710,6 +710,10 @@ footer .credit a {
     width: 90%;
     right: 2rem;
   }
+  
+  .hero .content .cta {
+    display: none;
+  }
 
   .about .row {
     flex-wrap: wrap;
@@ -759,5 +763,8 @@ footer .credit a {
 @media (max-width: 450px) {
   html {
     font-size: 55%;
+  }
+  .hero .content .cta {
+    display: none;
   }
 }
